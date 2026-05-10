@@ -20,7 +20,7 @@ Codex CLI uses `POST /v1/responses` (OpenAI Responses API), but most third-party
 
 ```bash
 # Clone & run
-git clone https://github.com/YOU/codex-proxy.git
+git clone https://github.com/Letfit/codex-proxy.git
 cd codex-proxy
 
 # Start with env vars
